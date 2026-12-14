@@ -14,3 +14,9 @@
 Порядок развертывания: 
 1) создать БД в SSMS из `db/schema.sql`, при необходимости изменить имя сервера в `WpfApp1/App.config` (или `bin/WpfApp1.exe.config`)
 2) запустить `bin/WpfApp1.exe` либо собрать проект в Visual Studio.
+
+ФИО,Логин,Пароль
+Михайлюк Анна Вячеславовна,5d4zbu@tutanota.com,rwVDh9
+Ситдикова Елена Анатольевна,ptec8ym@yahoo.com,LdNyos
+Ворсин Петр Евгеньевич,1qz4kw@mail.com,gynQMT
+Старикова Елена Павловна,4np6se@mail.com,AtnDjr
